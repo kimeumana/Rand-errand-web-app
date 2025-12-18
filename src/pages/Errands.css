@@ -1,0 +1,31 @@
+.errands-page {
+  display: flex;
+  gap: 20px;
+  height: calc(100vh - 120px);
+  overflow: hidden;
+  padding: 0;
+}
+
+.errands-page > * {
+  flex-shrink: 0;
+}
+
+@media (max-width: 1600px) {
+  .errands-page {
+    flex-wrap: wrap;
+    height: auto;
+    overflow: visible;
+  }
+  
+  .errands-page > * {
+    flex: 1 1 auto;
+    min-width: 300px;
+  }
+}
+
+@media (min-width: 1601px) {
+  .errands-page {
+    flex-wrap: nowrap;
+  }
+}
+

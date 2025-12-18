@@ -1,0 +1,210 @@
+.reports-page {
+  padding: 0;
+}
+
+.report-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.export-btn {
+  padding: 10px 20px;
+  background-color: var(--white);
+  color: var(--primary-purple);
+  border: 2px solid var(--primary-purple);
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.export-btn:hover {
+  background-color: var(--primary-purple);
+  color: var(--white);
+}
+
+.reports-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.report-card {
+  background-color: var(--white);
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.report-card.large {
+  grid-column: 1 / -1;
+}
+
+.report-card h2,
+.report-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 20px;
+}
+
+.chart-placeholder {
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--soft-gray);
+  border-radius: 8px;
+  color: var(--text-gray);
+}
+
+.chart-placeholder p:first-child {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.chart-placeholder p:last-child {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.top-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.top-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background-color: var(--soft-gray);
+  border-radius: 8px;
+}
+
+.top-rank {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-purple), var(--secondary-purple));
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.top-info {
+  flex: 1;
+}
+
+.top-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--charcoal);
+  margin-bottom: 4px;
+}
+
+.top-details {
+  font-size: 13px;
+  color: var(--text-gray);
+}
+
+.revenue-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.revenue-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background-color: var(--soft-gray);
+  border-radius: 8px;
+}
+
+.revenue-label {
+  font-size: 14px;
+  color: var(--text-gray);
+}
+
+.revenue-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--charcoal);
+}
+
+.revenue-value.positive {
+  color: var(--success-green);
+}
+
+.status-distribution {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.distribution-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.distribution-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.distribution-label {
+  font-size: 14px;
+  color: var(--charcoal);
+  font-weight: 500;
+}
+
+.distribution-value {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--charcoal);
+}
+
+.distribution-bar {
+  height: 8px;
+  background-color: var(--soft-gray);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.distribution-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.distribution-fill.purple {
+  background-color: var(--primary-purple);
+}
+
+.distribution-fill.yellow {
+  background-color: var(--warning-yellow);
+}
+
+.distribution-fill.green {
+  background-color: var(--success-green);
+}
+
+@media (max-width: 1200px) {
+  .reports-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .report-card.large {
+    grid-column: 1;
+  }
+}
+

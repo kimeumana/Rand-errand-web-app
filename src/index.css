@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Core light theme tokens – keeps your vibrant purple look */
+  --white: #ffffff;
+  --charcoal: #111827;
+  --text-gray: #6b7280;
+  --border-gray: #e5e7eb;
+  --soft-gray: #f3f4f6;
+  --light-purple: #f5f3ff;
+  --primary-purple: #6c63ff;
+  --secondary-purple: #a855f7;
+  --success-green: #16a34a;
+  --error-red: #ef4444;
+  --warning-yellow: #f59e0b;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+
+  /* Accent background hints (subtle, non‑foggy) */
+  --haze: #f2d5f8;
+  --midnight: #0f172a;
+  --mist: #f9fafb;
+  --mauve: #875c74;
+  --gold: #e9d985;
+
+  --surface: #ffffff;
+  --surface-bold: #f3f4ff;
+  --border: rgba(15, 23, 42, 0.08);
+  --shadow-soft: 0 10px 30px rgba(15, 23, 42, 0.12);
+  --shadow-hard: 0 18px 45px rgba(15, 23, 42, 0.18);
+  --blur: none;
+  --transition-fast: 0.2s ease;
+  --transition-slow: 0.45s ease;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--charcoal);
+  /* Soft ash grey background so white cards and text stay readable */
+  background-color: #e5e7eb;
+  background-attachment: fixed;
+  min-height: 100vh;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+button {
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast),
+    background-color var(--transition-fast), color var(--transition-fast);
+}
+
+input,
+textarea,
+select {
+  font-family: 'Poppins', sans-serif;
+  outline: none;
+  background: var(--white);
+  border: 1px solid var(--border-gray);
+  border-radius: 12px;
+  padding: 10px 12px;
+  color: var(--charcoal);
+  transition: border var(--transition-fast), box-shadow var(--transition-fast),
+    background var(--transition-fast), color var(--transition-fast);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--text-gray);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--primary-purple);
+  box-shadow: 0 0 0 1px rgba(108, 99, 255, 0.2);
+  background: var(--white);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.glass-panel {
+  background: var(--surface);
+  border: 1px solid var(--border-gray);
+  box-shadow: var(--shadow-soft);
+  border-radius: 20px;
+  transition: transform var(--transition-fast), border var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.glass-panel:hover {
+  transform: translateY(-2px);
+  border-color: rgba(108, 99, 255, 0.35);
+  box-shadow: var(--shadow-hard);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.04);
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--primary-purple), var(--secondary-purple));
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--secondary-purple), var(--primary-purple));
+}
+

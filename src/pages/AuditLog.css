@@ -1,0 +1,248 @@
+.audit-log-page {
+  padding: 0;
+}
+
+.audit-log-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.audit-log-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 8px;
+}
+
+.audit-log-header p {
+  font-size: 14px;
+  color: var(--text-gray);
+}
+
+.refresh-btn {
+  padding: 10px 20px;
+  background-color: var(--primary-purple);
+  color: var(--white);
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.refresh-btn:hover:not(:disabled) {
+  background-color: var(--secondary-purple);
+  transform: translateY(-2px);
+}
+
+.refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.audit-log-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 10px 20px;
+  border-radius: 20px;
+  background-color: var(--white);
+  color: var(--text-gray);
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: 1px solid var(--border-gray);
+}
+
+.filter-btn:hover {
+  background-color: var(--soft-gray);
+  border-color: var(--primary-purple);
+}
+
+.filter-btn.active {
+  background-color: var(--primary-purple);
+  color: var(--white);
+  border-color: var(--primary-purple);
+}
+
+.audit-log-table {
+  background-color: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.table-header {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 0.8fr 0.8fr 1.5fr;
+  gap: 16px;
+  padding: 16px 20px;
+  background-color: var(--soft-gray);
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--charcoal);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 0.8fr 0.8fr 1.5fr;
+  gap: 16px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-gray);
+  transition: background-color 0.2s ease;
+}
+
+.table-row:hover {
+  background-color: var(--soft-gray);
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.col-timestamp {
+  font-size: 13px;
+  color: var(--charcoal);
+  font-family: 'Courier New', monospace;
+}
+
+.col-email {
+  font-size: 14px;
+  color: var(--charcoal);
+  font-weight: 500;
+}
+
+.device-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.device-type {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--charcoal);
+}
+
+.device-info small {
+  font-size: 11px;
+  color: var(--text-gray);
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-badge.success {
+  background-color: #E8F5E9;
+  color: #2E7D32;
+}
+
+.status-badge.failed {
+  background-color: #FFEBEE;
+  color: #C62828;
+}
+
+.risk-score {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+  min-width: 50px;
+}
+
+.risk-score.none {
+  background-color: #E8F5E9;
+  color: #2E7D32;
+}
+
+.risk-score.low {
+  background-color: #FFF4E0;
+  color: #F57C00;
+}
+
+.risk-score.medium {
+  background-color: #FFE0B2;
+  color: #E65100;
+}
+
+.risk-score.high {
+  background-color: #FFEBEE;
+  color: #C62828;
+}
+
+.col-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+}
+
+.warning-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  background-color: #FFF4E0;
+  color: #E65100;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.col-details small {
+  color: var(--text-gray);
+  font-size: 11px;
+}
+
+.table-loading,
+.table-empty,
+.access-denied {
+  padding: 60px 20px;
+  text-align: center;
+  color: var(--text-gray);
+}
+
+.access-denied h2 {
+  font-size: 24px;
+  color: var(--charcoal);
+  margin-bottom: 12px;
+}
+
+@media (max-width: 1200px) {
+  .table-header,
+  .table-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .table-header > div,
+  .table-row > div {
+    padding: 4px 0;
+  }
+
+  .table-header > div::before {
+    content: attr(data-label) ': ';
+    font-weight: 600;
+    margin-right: 8px;
+  }
+}
+

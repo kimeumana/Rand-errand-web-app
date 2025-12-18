@@ -1,0 +1,236 @@
+.mpesa-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3000;
+  padding: 20px;
+}
+
+.mpesa-content {
+  background-color: var(--white);
+  border-radius: 16px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+.mpesa-header {
+  background: linear-gradient(135deg, #00A859 0%, #00C853 100%);
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--white);
+}
+
+.mpesa-logo {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.mpesa-close {
+  background: none;
+  border: none;
+  color: var(--white);
+  font-size: 32px;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.mpesa-close:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.mpesa-form {
+  padding: 30px;
+}
+
+.mpesa-form h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 16px;
+}
+
+.mpesa-amount {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--primary-purple);
+  margin-bottom: 24px;
+  text-align: center;
+  padding: 12px;
+  background-color: var(--soft-gray);
+  border-radius: 8px;
+}
+
+.mpesa-info {
+  color: var(--text-gray);
+  font-size: 14px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--charcoal);
+  margin-bottom: 8px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid var(--border-gray);
+  border-radius: 8px;
+  font-size: 16px;
+  color: var(--charcoal);
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: #00A859;
+  outline: none;
+}
+
+.form-group small {
+  display: block;
+  font-size: 12px;
+  color: var(--text-gray);
+  margin-top: 6px;
+}
+
+.mpesa-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.mpesa-cancel {
+  flex: 1;
+  padding: 12px;
+  background-color: var(--soft-gray);
+  color: var(--charcoal);
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.mpesa-cancel:hover {
+  background-color: var(--border-gray);
+}
+
+.mpesa-submit {
+  flex: 2;
+  padding: 12px;
+  background: linear-gradient(135deg, #00A859 0%, #00C853 100%);
+  color: var(--white);
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.mpesa-submit:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 168, 89, 0.3);
+}
+
+.mpesa-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.mpesa-processing {
+  padding: 40px 30px;
+  text-align: center;
+}
+
+.processing-spinner {
+  width: 60px;
+  height: 60px;
+  border: 4px solid var(--soft-gray);
+  border-top-color: #00A859;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.mpesa-processing h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 12px;
+}
+
+.mpesa-processing p {
+  color: var(--text-gray);
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.mpesa-phone {
+  font-weight: 600;
+  color: var(--charcoal);
+}
+
+.mpesa-success {
+  padding: 40px 30px;
+  text-align: center;
+}
+
+.success-icon {
+  font-size: 64px;
+  margin-bottom: 20px;
+}
+
+.mpesa-success h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 12px;
+}
+
+.mpesa-success p {
+  color: var(--text-gray);
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.mpesa-reference {
+  font-size: 12px;
+  color: var(--text-gray);
+  margin-top: 16px;
+  padding: 8px;
+  background-color: var(--soft-gray);
+  border-radius: 6px;
+  font-family: monospace;
+}
+
